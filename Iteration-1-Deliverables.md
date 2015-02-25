@@ -3,7 +3,7 @@
 ### **Deliverables**
 [**Link to Our Github Repo**](https://github.com/charlespark94/ER-Core-Staff-Scheduler)
 
-[**Link to Our Short Interview Video**](https://youtube.com)
+[**Link to Our Short Interview Video**](https://www.dropbox.com/s/pcceg4r97qsg33a/iteration%200%20-%20initial%20meeting%20with%20customer.mov?dl=0)
 
 ### **Lo-fi Mockups**
 **User Story 1: Core Staff Login**
